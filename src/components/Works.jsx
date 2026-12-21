@@ -78,7 +78,7 @@ const Works = () => {
           Following projects showcases my skills and experience through real
           world examples of my work . Each project is breifly described with
           links to code repositories . it reflects my ability to solve complex
-          problems, work with different tectnologies, and manage projects
+          problems, work with different technologies, and manage projects
           effectively.
         </motion.p>
       </div>
