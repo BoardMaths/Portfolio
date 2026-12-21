@@ -38,10 +38,10 @@ const About = () => {
         I'm a skilled Software Engineer with a Post Graduate degree in Computer
         Science, professional experience in TypeScript and JavaScript, Python,
         Java, C, C++, and expertise in frameworks like React,Node.js, Django,
-        Next.js and Three.js, I'm a quick learner and collaborate closely with
-        clients to create efficient, scalable, and user-friendly solutions that
-        solve real-world problems, Let's work together to bring your ideas to
-        life!
+        Next.js, Three.js and more, I'm a quick learner and collaborate closely
+        with clients to create efficient, scalable, and user-friendly solutions
+        that solve real-world problems, Let's work together to bring your ideas
+        to life!
       </motion.p>
       <div className="mt-20 flex flex-wrap gap-10">
         {services.map((service, index) => (
