@@ -18,8 +18,11 @@ const Hero = () => {
               Hi I'm <span className="text-[#915eff]">Williams</span>
             </h1>
             <p className={`${styles.heroSubText} mt-2 text-white-100 `}>
-              I develop websites, web applications,{" "}
-              <br className="sm:block hidden" /> 3D visuals and user interfaces
+              I develop softwares such as websites, web applications,kernel
+              modules, device drivers, file systems, and OS internals, load
+              balancers, proxies (such as HAProxy), and low-level TCP/IP or
+              custom protocol stacks, <br className="sm:block hidden" /> 3D
+              visuals and user interfaces
             </p>
           </div>
         </div>
